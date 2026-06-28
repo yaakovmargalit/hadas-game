@@ -647,7 +647,8 @@ body {
 }
 
 .modal-text {
-  font-size: 1.4rem;
+  font-size: 1.55rem;
+  line-height: 1.8;
   font-weight: 600;
   color: var(--text-dark);
   margin-bottom: 30px;
