@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>מִשְׂחַק הַחֶשְׁבּוֹן שֶׁל כִּיתָה בּ'1 - חַבָּ״ד נְתִיבוֹת</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Utilities Bar -->
+  <div class="top-bar">
+    <div class="star-counter">
+      <span class="star-icon">⭐</span>
+      <span id="star-count">0</span>
+    </div>
+    <button class="mute-btn" id="mute-toggle" aria-label="השתק קול" title="השתק קול">
+      🔊
+    </button>
+  </div>
+
+  <!-- Main Game Container -->
+  <div class="container">
+    
+    <!-- 1. Welcome / Character Selection Screen -->
+    <div class="screen active" id="welcome-screen">
+      <div class="welcome-card">
+        <h1 class="game-title">מִשְׂחַק הַחֶשְׁבּוֹן שֶׁל כִּיתָה בּ'1</h1>
+        <p class="subtitle">אַתְגָּר כֶּפֶל וְחִלּוּק צִבְעוֹנִי וּמַלְהִיב לְכִיתָה בּ'1 בְּבֵית סֵפֶר חַבָּ״ד נְתִיבוֹת! פִּתְרוּ אֶת הַתַּרְגִּילִים וְגַלּוּ אֶת הַמִּשְׁפָּטִים הַסּוֹדִיִּים ✨</p>
+        
+        <div class="char-select-section">
+          <h2 class="char-select-title">בַּחֲרוּ אֶת הַדְּמוּת הַמְּלַוָּה שֶׁלָּכֶם:</h2>
+          <div class="char-grid">
+            
+            <!-- Character 1: Star -->
+            <div class="char-card selected" data-char="star">
+              <svg class="char-avatar" viewBox="0 0 100 100">
+                <path d="M50 5 L63 38 L98 38 L70 59 L81 92 L50 72 L19 92 L30 59 L2 38 L37 38 Z" fill="#fee440" stroke="#3f3d56" stroke-width="3" stroke-linejoin="round"/>
+                <path class="eyes" d="M38 48 Q43 44 48 48 M52 48 Q57 44 62 48" stroke="#3f3d56" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <circle class="cheeks" cx="33" cy="54" r="5" fill="#ff8da1" opacity="0.7"/>
+                <circle class="cheeks" cx="67" cy="54" r="5" fill="#ff8da1" opacity="0.7"/>
+                <path d="M46 58 Q50 62 54 58" stroke="#3f3d56" stroke-width="3" fill="none" stroke-linecap="round"/>
+              </svg>
+              <span class="char-name">כּוֹכָבִית</span>
+            </div>
+
+            <!-- Character 2: Unicorn -->
+            <div class="char-card" data-char="unicorn">
+              <svg class="char-avatar" viewBox="0 0 100 100">
+                <polygon points="25,45 20,20 38,38" fill="#ffffff" stroke="#3f3d56" stroke-width="2.5"/>
+                <polygon points="23,42 19,25 32,36" fill="#ffb7b2"/>
+                <polygon points="75,45 80,20 62,38" fill="#ffffff" stroke="#3f3d56" stroke-width="2.5"/>
+                <polygon points="77,42 81,25 68,36" fill="#ffb7b2"/>
+                <ellipse cx="50" cy="55" rx="28" ry="24" fill="#ffffff" stroke="#3f3d56" stroke-width="3"/>
+                <path d="M22 55 Q18 70 28 78" stroke="#ffb7b2" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <path d="M78 55 Q82 70 72 78" stroke="#b5ead7" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <polygon points="50,5 44,32 56,32" fill="#fee440" stroke="#fbd512" stroke-width="2" stroke-linejoin="round"/>
+                <path class="eyes" d="M38 52 Q44 56 44 52 M62 52 Q56 56 56 52" stroke="#3f3d56" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                <circle class="cheeks" cx="32" cy="58" r="4" fill="#ff8da1" opacity="0.7"/>
+                <circle class="cheeks" cx="68" cy="58" r="4" fill="#ff8da1" opacity="0.7"/>
+                <ellipse cx="50" cy="64" rx="14" ry="8" fill="#ffe5ec" stroke="#3f3d56" stroke-width="2"/>
+                <circle cx="45" cy="64" r="1.5" fill="#3f3d56"/>
+                <circle cx="55" cy="64" r="1.5" fill="#3f3d56"/>
+              </svg>
+              <span class="char-name">קֶשֶׁת</span>
+            </div>
+
+            <!-- Character 3: Kitten -->
+            <div class="char-card" data-char="kitten">
+              <svg class="char-avatar" viewBox="0 0 100 100">
+                <polygon points="22,42 12,18 35,32" fill="#e2e8f0" stroke="#3f3d56" stroke-width="2.5"/>
+                <polygon points="24,39 16,21 31,31" fill="#ffb7b2"/>
+                <polygon points="78,42 88,18 65,32" fill="#e2e8f0" stroke="#3f3d56" stroke-width="2.5"/>
+                <polygon points="76,39 84,21 69,31" fill="#ffb7b2"/>
+                <ellipse cx="50" cy="55" rx="32" ry="26" fill="#e2e8f0" stroke="#3f3d56" stroke-width="3"/>
+                <circle class="eyes" cx="36" cy="52" r="4.5" fill="#3f3d56"/>
+                <circle class="eyes" cx="64" cy="52" r="4.5" fill="#3f3d56"/>
+                <circle cx="37.5" cy="50.5" r="1.5" fill="#ffffff"/>
+                <circle cx="65.5" cy="50.5" r="1.5" fill="#ffffff"/>
+                <polygon points="50,59 48,57 52,57" fill="#ff8da1"/>
+                <path d="M46 61 Q50 63 50 61 Q50 63 54 61" stroke="#3f3d56" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <line x1="22" y1="58" x2="8" y2="56" stroke="#3f3d56" stroke-width="2" stroke-linecap="round"/>
+                <line x1="22" y1="62" x2="6" y2="63" stroke="#3f3d56" stroke-width="2" stroke-linecap="round"/>
+                <line x1="78" y1="58" x2="92" y2="56" stroke="#3f3d56" stroke-width="2" stroke-linecap="round"/>
+                <line x1="78" y1="62" x2="94" y2="63" stroke="#3f3d56" stroke-width="2" stroke-linecap="round"/>
+                <circle class="cheeks" cx="28" cy="58" r="4" fill="#ff8da1" opacity="0.7"/>
+                <circle class="cheeks" cx="72" cy="58" r="4" fill="#ff8da1" opacity="0.7"/>
+              </svg>
+              <span class="char-name">מִיצִי</span>
+            </div>
+
+            <!-- Character 4: Panda -->
+            <div class="char-card" data-char="panda">
+              <svg class="char-avatar" viewBox="0 0 100 100">
+                <circle cx="28" cy="30" r="14" fill="#3f3d56"/>
+                <circle cx="72" cy="30" r="14" fill="#3f3d56"/>
+                <circle cx="50" cy="55" r="32" fill="#ffffff" stroke="#3f3d56" stroke-width="3"/>
+                <ellipse cx="38" cy="53" rx="9" ry="12" fill="#3f3d56" transform="rotate(-15 38 53)"/>
+                <ellipse cx="62" cy="53" rx="9" ry="12" fill="#3f3d56" transform="rotate(15 62 53)"/>
+                <circle cx="38" cy="51" r="3" fill="#ffffff"/>
+                <circle cx="62" cy="51" r="3" fill="#ffffff"/>
+                <circle class="cheeks" cx="30" cy="64" r="4" fill="#ff8da1" opacity="0.7"/>
+                <circle class="cheeks" cx="70" cy="64" r="4" fill="#ff8da1" opacity="0.7"/>
+                <polygon points="50,60 47,57 53,57" fill="#3f3d56"/>
+                <path d="M47 62 Q50 65 53 62" stroke="#3f3d56" stroke-width="2" fill="none" stroke-linecap="round"/>
+              </svg>
+              <span class="char-name">פַּנְדּוּשׁ</span>
+            </div>
+
+          </div>
+        </div>
+        
+        <button class="btn-bubble" id="start-game-btn">מַתְחִילִים לְשַׂחֵק! 🚀</button>
+      </div>
+    </div>
+
+    <!-- Stage 1: History Lesson Screen -->
+    <div class="screen" id="stage1-screen">
+      <div class="welcome-card lesson-card" style="max-width: 750px;">
+        <span class="level-indicator">שָׁלָב 1: מַסָּע בַּזְּמַן 🕰️</span>
+        <h2 class="game-title" style="font-size: 2.2rem; margin-top: 10px;" id="lesson-slide-title">הִיסְטוֹרְיַת הַחֶשְׁבּוֹן</h2>
+        
+        <!-- Illustration Container -->
+        <div class="lesson-illustration-box" id="lesson-illustration-box" style="margin: 20px 0; display: flex; justify-content: center; min-height: 180px; align-items: center;">
+          <!-- Injected dynamically by JS (Pyramid, Dates, Calculus pebbles, etc.) -->
+        </div>
+        
+        <!-- Story Text -->
+        <p class="subtitle" id="lesson-slide-text" style="font-size: 1.25rem; line-height: 1.7; min-height: 120px; padding: 0 15px; margin-bottom: 25px; color: var(--text-dark); text-align: center;">
+          טוֹעֵן סִפּוּר...
+        </p>
+        
+        <!-- Slide Progress Dots -->
+        <div class="slide-dots" id="slide-dots" style="display: flex; gap: 8px; justify-content: center; margin-bottom: 20px;">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        
+        <!-- Navigation Buttons -->
+        <div style="display: flex; gap: 15px; width: 100%; justify-content: center; margin-top: 10px;">
+          <button class="hint-toggle-btn" id="lesson-prev-btn" style="margin: 0; padding: 10px 25px;">⬅️ אָחוֹרָה</button>
+          <button class="btn-bubble" id="lesson-next-btn" style="padding: 10px 35px; font-size: 1.3rem; box-shadow: 0 4px 0 #d94a6b;">הַמְשֵׁךְ ➡️</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. Main Play Screen -->
+    <div class="screen" id="play-screen">
+      <div class="play-layout">
+        
+        <!-- Left Main Column (Question & Character Feed) -->
+        <div class="main-column">
+          
+          <!-- Current Math Question Card -->
+          <div class="question-card">
+            <span class="level-indicator" id="level-indicator">שָׁלָב 3: פִּעְנוּחַ הַקּוֹד - חֵלֶק 1 מִתּוֹךְ 2</span>
+            
+            <div class="question-text" id="question-display">
+              <span class="operand">5</span>
+              <span class="operand">×</span>
+              <span class="operand">6</span>
+              <span class="operand">=</span>
+              <span class="operand">?</span>
+            </div>
+            
+            <!-- Hint Button & Visual Container -->
+            <button class="hint-toggle-btn" id="hint-toggle-btn">💡 צְרִיכִים רֶמֶז?</button>
+            <div class="hint-visual-panel" id="hint-visual-panel"></div>
+
+            <div class="answers-grid" id="answers-container">
+              <button class="answer-bubble">20</button>
+              <button class="answer-bubble">30</button>
+              <button class="answer-bubble">25</button>
+              <button class="answer-bubble">35</button>
+            </div>
+          </div>
+          
+          <!-- Cute character speech bubble HUD -->
+          <div class="helper-hud">
+            <div id="helper-avatar-container">
+              <!-- Rendered dynamically in JS -->
+            </div>
+            <div class="speech-bubble" id="helper-speech">
+              הֵיי כִּיתָה בּ'1! בּוֹאוּ נִפְתֹּר אֶת הַתַּרְגִּיל הָרִאשׁוֹן כְּדֵי לְהַתְחִיל לִפְתֹּחַ אֶת הַמִּשְׁפָּט הַסּוֹדִי!
+            </div>
+          </div>
+
+        </div>
+        
+        <!-- Right Column (Secret Code Table) -->
+        <div class="sidebar-panel">
+          <h2 class="sidebar-title">מַפְתֵּחַ הַקּוֹד הַסּוֹדִי 🔑</h2>
+          <div class="code-table-wrapper">
+            <div class="code-grid" id="code-table-body">
+              <!-- Filled dynamically by JavaScript -->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+      
+      <!-- Bottom Section (Secret Board Panel) -->
+      <div class="secret-board-panel">
+        <h2 class="board-title">גַּלּוּ אֶת הַמִּשְׁפָּט הַסּוֹדִי: ✨</h2>
+        <div class="phrase-container" id="phrase-board">
+          <!-- Blanks loaded dynamically -->
+        </div>
+      </div>
+      
+    </div>
+
+    <!-- Stage 3: Trivia Quiz Screen -->
+    <div class="screen" id="stage3-screen">
+      <div class="welcome-card trivia-card" style="max-width: 700px;">
+        <span class="level-indicator">שָׁלָב 2: אַתְגָּר הַטְּרִיבְיָה 🧠</span>
+        
+        <!-- Progress Bar -->
+        <div class="trivia-progress-container" style="margin: 15px auto 25px; max-width: 450px; width: 100%;">
+          <div class="trivia-progress-bar" style="background: #edf2f7; height: 16px; border-radius: 10px; overflow: hidden; display: flex; width: 100%; box-shadow: inset 0 2px 4px rgba(0,0,0,0.05); border: 2px solid rgba(0,0,0,0.02);">
+            <div class="trivia-progress-fill" id="trivia-progress-fill" style="background: linear-gradient(90deg, var(--primary-pink), var(--primary-purple)); width: 33%; height: 100%; border-radius: 10px; transition: width 0.4s ease;"></div>
+          </div>
+          <span id="trivia-progress-text" style="font-weight: 700; color: var(--primary-purple); margin-top: 8px; display: block; font-size: 1.1rem; text-align: center;">שְׁאֵלָה 1 מִתּוֹךְ 3</span>
+        </div>
+        
+        <!-- Question -->
+        <div class="trivia-question-box" style="margin-bottom: 25px; padding: 0 10px;">
+          <h2 class="trivia-question" id="trivia-question-text" style="font-size: 1.8rem; font-weight: 800; color: var(--text-dark); line-height: 1.4;">טוֹעֵן שְׁאֵלָה...</h2>
+        </div>
+        
+        <!-- Answers Grid -->
+        <div class="answers-grid" id="trivia-answers-container" style="max-width: 550px; margin: 0 auto 25px;">
+          <!-- Injected dynamically by JS -->
+        </div>
+        
+        <!-- Helper HUD for Trivia -->
+        <div class="helper-hud" style="margin: 15px auto 0; width: 90%;">
+          <div id="trivia-helper-avatar-container"></div>
+          <div class="speech-bubble" id="trivia-helper-speech">
+            בּוֹאוּ נִרְאֶה מִי זוֹכֵר מָה לָמַדְנוּ בְּשִׁעוּר הַהִיסְטוֹרְיָה!
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 3. Celebration Modal (Between Levels) -->
+  <div class="modal-overlay" id="celebration-modal">
+    <div class="modal-content">
+      <div class="modal-character" id="celebration-char-container">
+        <!-- Inlined active character SVG -->
+      </div>
+      <h2 class="modal-title">כָּל הַכָּבוֹד, כִּיתָה בּ'1! 🎉</h2>
+      <p class="modal-text" id="celebration-phrase-text">פִּעְנַחְתֶּם אֶת הַמִּשְׁפָּט: "כָּל הַכָּבוֹד"</p>
+      <button class="btn-bubble" id="next-level-btn">לַשָּׁלָב הַבָּא! 🌟</button>
+    </div>
+  </div>
+
+  <!-- Stage 3: Cipher Game Intro Modal -->
+  <div class="modal-overlay" id="cipher-welcome-modal">
+    <div class="modal-content" style="max-width: 600px; padding: 35px 25px;">
+      <span class="level-indicator">הָאֶתְגָּר הַסּוֹפִי: פִּעְנוּחַ הַקּוֹד 🔑</span>
+      <div class="modal-character" style="width: 160px; height: 120px; margin-bottom: 15px;">
+        <!-- Scroll & Key SVG -->
+        <svg viewBox="0 0 200 120" style="width: 100%; height: 100%;">
+          <path d="M40 20 L160 20 C170 20 170 40 160 40 L40 40 C30 40 30 20 40 20 Z" fill="#ffe5ec" stroke="#3f3d56" stroke-width="2"/>
+          <path d="M40 35 L160 35 L160 95 C160 105 140 105 140 95 L40 95 C30 95 30 35 40 35 Z" fill="#fff0f5" stroke="#3f3d56" stroke-width="2"/>
+          <line x1="50" y1="50" x2="140" y2="50" stroke="#ff6b8b" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="50" y1="65" x2="130" y2="65" stroke="#9b5de5" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="50" y1="80" x2="120" y2="80" stroke="#00bbf9" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="160" cy="80" r="10" fill="none" stroke="#fee440" stroke-width="3"/>
+          <line x1="160" y1="90" x2="160" y2="105" stroke="#fee440" stroke-width="3"/>
+          <line x1="160" y1="97" x2="155" y2="97" stroke="#fee440" stroke-width="3"/>
+          <line x1="160" y1="103" x2="155" y2="103" stroke="#fee440" stroke-width="3"/>
+        </svg>
+      </div>
+      <h2 class="modal-title" style="font-size: 1.8rem;">מוּכָנִים לַקּוֹד הַמִּסְתּוֹרִי? 🔑</h2>
+      <p class="modal-text" style="font-size: 1.15rem; line-height: 1.6; margin-bottom: 20px; color: var(--text-dark);">
+        הַכֶּפֶל וְהַחִלּוּק עָזְרוּ לִילָדִים לְאֹרֶךְ כָּל הַהִיסְטוֹרְיָה לְחַלֵּק מַמְתַּקִּים, לִסְפֹּר בַּעֲלֵי חַיִּים וּלְשַׂחֵק יַחַד. כָּעֵת, נִשְׁלַח אֲלֵיכֶם מִכְתָּב סוֹדִי מֵהֶעָבָר הָרָחוֹק הַמֻּרְכָּב מִקּוֹדִים מִסְפָּרִיִּים! הַאִם תַּצְלִיחוּ לִפְתֹּר אֶת הַתַּרְגִּילִים וּלְפַעְנֵחַ אֶת הַמִּשְׁפָּטִים הַסּוֹדִיִּים?
+      </p>
+      <button class="btn-bubble" id="start-cipher-btn">מַתְחִילִים בַּפִּעְנוּחַ! 🔑</button>
+    </div>
+  </div>
+
+  <!-- 4. Final Win Modal (End of Game) -->
+  <div class="modal-overlay" id="final-win-modal">
+    <div class="modal-content">
+      <div class="modal-character">
+        <!-- Cute Animated Trophy -->
+        <svg viewBox="0 0 100 100" style="width: 100%; height: 100%;">
+          <path d="M30 20 L70 20 L65 60 Q50 70 35 60 Z" fill="#fee440" stroke="#3f3d56" stroke-width="3"/>
+          <path d="M50 65 L50 85 M35 85 L65 85" stroke="#3f3d56" stroke-width="4" stroke-linecap="round"/>
+          <path d="M30 30 Q15 30 20 45 Q25 50 32 45" fill="none" stroke="#fee440" stroke-width="5" stroke-linecap="round"/>
+          <path d="M70 30 Q85 30 80 45 Q75 50 68 45" fill="none" stroke="#fee440" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="10" fill="#ffffff" opacity="0.3"/>
+          <polygon points="50,28 53,36 61,36 55,42 57,50 50,45 43,50 45,42 39,36 47,36" fill="#ffffff"/>
+        </svg>
+      </div>
+      <h2 class="modal-title">נִיצָּחוֹן מֻשְׁלָם! 🏆</h2>
+      <p class="modal-text">כִּיתָה בּ'1, פְּתַרְתֶּם אֶת כָּל הַתַּרְגִּילִים וּפִעְנַחְתֶּם אֶת כָּל הַקּוֹדִים! אַתֶּם אֲלוּפֵי הַכֶּפֶל וְהַחִלּוּק הָרִשְׁמִיִּים! 👑</p>
+      <button class="btn-bubble" id="replay-btn">לְשַׂחֵק מֵהַתְחָלָה 🔄</button>
+    </div>
+  </div>
+
+  <!-- Canvas for Confetti -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
