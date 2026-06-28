@@ -126,7 +126,7 @@
         </div>
         
         <!-- Story Text -->
-        <p class="subtitle" id="lesson-slide-text" style="font-size: 1.25rem; line-height: 1.7; min-height: 120px; padding: 0 15px; margin-bottom: 25px; color: var(--text-dark); text-align: center;">
+        <p class="subtitle" id="lesson-slide-text" style="font-size: 1.55rem; line-height: 1.85; min-height: 120px; padding: 0 15px; margin-bottom: 25px; color: var(--text-dark); text-align: center;">
           טוֹעֵן סִפּוּר...
         </p>
         
@@ -300,7 +300,35 @@
       </div>
       <h2 class="modal-title">נִיצָּחוֹן מֻשְׁלָם! 🏆</h2>
       <p class="modal-text">כִּיתָה בּ'1, פְּתַרְתֶּם אֶת כָּל הַתַּרְגִּילִים וּפִעְנַחְתֶּם אֶת כָּל הַקּוֹדִים! אַתֶּם אֲלוּפֵי הַכֶּפֶל וְהַחִלּוּק הָרִשְׁמִיִּים! 👑</p>
-      <button class="btn-bubble" id="replay-btn">לְשַׂחֵק מֵהַתְחָלָה 🔄</button>
+      <button class="btn-bubble" id="replay-btn" style="background: var(--primary-pink); box-shadow: 0 4px 0 #d94a6b; font-size: 1.4rem; padding: 12px 40px;">לְסִיּוּם הַשָּׁנָה 🎓</button>
+    </div>
+  </div>
+
+  <!-- Stage 4: Thank You Letter to Teacher Michal Modal -->
+  <div class="modal-overlay" id="teacher-thankyou-modal">
+    <div class="modal-content" style="max-width: 600px; padding: 40px 30px; background: linear-gradient(135deg, #fff0f5 0%, #ffffff 100%); border: 5px solid #ffb7b2;">
+      <span class="level-indicator" style="background: #ffe5ec; color: #ff6b8b;">מִכְתַּב תּוֹדָה וּבְרָכָה 📝❤️</span>
+      
+      <!-- Hearts SVG -->
+      <div style="margin: 15px auto 10px; display: flex; justify-content: center; height: 70px;">
+        <svg viewBox="0 0 100 60" style="width: 120px; height: 100%;">
+          <path d="M12 20 C12 10, 28 10, 28 20 C28 32, 12 45, 12 45 C12 45, -4 32, -4 20 C-4 10, 12 10, 12 20" fill="#ff6b8b" stroke="#3f3d56" stroke-width="2" transform="scale(0.8) translate(15, 0)"/>
+          <path d="M12 20 C12 10, 28 10, 28 20 C28 32, 12 45, 12 45 C12 45, -4 32, -4 20 C-4 10, 12 10, 12 20" fill="#9b5de5" stroke="#3f3d56" stroke-width="2" transform="scale(0.6) translate(80, 20)"/>
+          <path d="M12 20 C12 10, 28 10, 28 20 C28 32, 12 45, 12 45 C12 45, -4 32, -4 20 C-4 10, 12 10, 12 20" fill="#fee440" stroke="#3f3d56" stroke-width="2" transform="scale(0.5) translate(40, 45)"/>
+        </svg>
+      </div>
+
+      <h2 class="modal-title" style="font-size: 2.1rem; color: #ff6b8b; margin-bottom: 20px;">מוֹרָה מִיכַל הַיְּקָרָה! 🌸</h2>
+      
+      <div class="thankyou-card-text" style="font-size: 1.35rem; line-height: 1.8; color: var(--text-dark); text-align: center; margin-bottom: 30px; font-weight: 700; background: rgba(255,255,255,0.6); padding: 20px; border-radius: 15px; border: 2px dashed #ffb7b2; box-shadow: 0 4px 15px rgba(255, 183, 178, 0.15);">
+        לַמּוֹרָה מִיכַל הַיְּקָרָה וְהַמַּקְסִימָה,<br>
+        תּוֹדָה רַבָּה עַל שָׁנָה נִפְלָאָה, מְלֵאַת לְמִידָה, חֲוָיוֹת וְחִיּוּכִים!<br>
+        בִּזְכוּתֵךְ אָנוּ שׁוֹלְטוֹת בְּכֶפֶל, בְּחִלּוּק וּבִקְרִיאָה, וּמִתְחַנְּכוֹת לְמִדּוֹת טוֹבוֹת וִירְאַת שָׁמַיִם.<br><br>
+        מֵאַחֲלוֹת מִכָּל הַלֵּב,<br>
+        <span style="font-size: 1.45rem; color: #9b5de5;">תַּלְמִידוֹת כִּיתָה בּ'1, חַבָּ״ד נְתִיבוֹת 🌸✨</span>
+      </div>
+      
+      <button class="btn-bubble" id="replay-from-thankyou-btn" style="box-shadow: 0 4px 0 #9b5de5; background: var(--primary-purple); font-size: 1.25rem;">לְשַׂחֵק שׁוּב 🔄</button>
     </div>
   </div>
 

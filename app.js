@@ -639,6 +639,7 @@ function restartGame() {
   document.getElementById('play-screen').classList.remove('active');
   document.getElementById('stage3-screen').classList.remove('active');
   document.getElementById('cipher-welcome-modal').classList.remove('active');
+  document.getElementById('teacher-thankyou-modal').classList.remove('active');
   document.getElementById('welcome-screen').classList.add('active');
   
   gameState.stars = 0;
@@ -1046,10 +1047,24 @@ function initEventListeners() {
     nextLevel();
   });
   
-  // Replay Game Button
+  // Replay Game Button (Shows Teacher Michal Thank You Card)
   document.getElementById('replay-btn').addEventListener('click', () => {
     playBubbleSound();
+    document.getElementById('final-win-modal').classList.remove('active');
+    document.getElementById('teacher-thankyou-modal').classList.add('active');
+  });
+  
+  // Replay from Thank You Card Button
+  document.getElementById('replay-from-thankyou-btn').addEventListener('click', () => {
+    playBubbleSound();
+    document.getElementById('teacher-thankyou-modal').classList.remove('active');
     restartGame();
+  });
+  
+  // Hint Toggle Button
+  document.getElementById('hint-toggle-btn').addEventListener('click', () => {
+    playBubbleSound();
+    toggleHint();
   });
   
   // Stage 3 Cipher Welcome Start Button
@@ -1069,11 +1084,6 @@ function initEventListeners() {
     loadLevel(0);
   });
   
-  // Hint Toggle Button
-  document.getElementById('hint-toggle-btn').addEventListener('click', () => {
-    playBubbleSound();
-    toggleHint();
-  });
 }
 
 // Load application
